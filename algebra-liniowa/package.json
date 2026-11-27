@@ -4,6 +4,7 @@
   "scripts": {
     "clean": "rimraf src/.observablehq/cache",
     "build": "observable build",
+    "standalone": "observable build && node scripts/build-standalone.mjs",
     "dev": "observable preview",
     "deploy": "observable deploy",
     "observable": "observable"
@@ -13,6 +14,7 @@
     "mathjs": "^15.2.0"
   },
   "devDependencies": {
+    "esbuild": "^0.27.7",
     "rimraf": "^5.0.5"
   },
   "engines": {

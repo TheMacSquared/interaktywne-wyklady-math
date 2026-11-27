@@ -4,9 +4,7 @@ Ten plik daje świeżej sesji Claude kontekst potrzebny do dalszej pracy. Jeśli
 
 ## Czym to jest
 
-Repozytorium interaktywnych wykładów matematycznych dla studentów kierunków niematematycznych. Każdy podkatalog na poziomie głównym to osobny wykład = osobny projekt Observable Framework. Aktualnie zawiera tylko prototyp wykładu z algebry liniowej; wykład z analizy matematycznej dojdzie później jako siostrzany projekt.
-
-Stan: prototyp jednego rozdziału. Walidujemy stack zanim rozbudujemy.
+Repozytorium interaktywnych materiałów matematycznych dla studentów kierunków niematematycznych. Każdy podkatalog na poziomie głównym to osobny projekt Observable Framework. Aktualnie: `algebra-liniowa/` — galeria małych aplikacji dla studentów pierwszego roku (wektory, macierze jako przekształcenia, iloczyn skalarny, układy równań). Jedna strona = jedno pojęcie; panel boczny przełącza tematy. Nie jest to wykład ciągły.
 
 ## Kim jest user
 
@@ -78,6 +76,8 @@ npm run dev                 # http://127.0.0.1:3000/
 ```
 
 Strona rozdziału: http://127.0.0.1:3000/02-przeksztalcenia-liniowe/01-wartosci-wlasne
+
+Wersja samodzielna (bez serwera, do wysłania): `npm run standalone` tworzy `algebra-liniowa/dist-standalone/` — jeden plik HTML na stronę galerii, otwierany dwukrotnie kliknięciem. Skrypt: `algebra-liniowa/scripts/build-standalone.mjs`. Strony używające Three.js wymagają internetu.
 
 ## Co już działa (prototyp rozdziału "Wartości własne 2×2")
 
